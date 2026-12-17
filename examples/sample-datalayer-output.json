@@ -1,0 +1,79 @@
+[
+  {
+    "event": "view_item",
+    "page_location": "https://shop.example.com/products/rudraksha?utm_source=facebook&utm_campaign=c1&fbclid=FB1&gclid=G1",
+    "page_path": "/products/rudraksha",
+    "ecommerce": {
+      "currency": "USD",
+      "value": 49,
+      "items": [
+        {
+          "item_id": "4001",
+          "item_name": "Rudraksha Mala",
+          "item_brand": "Store",
+          "item_category": "Malas",
+          "item_variant": "5 Mukhi",
+          "price": 49,
+          "quantity": 1,
+          "index": 0
+        }
+      ]
+    }
+  },
+  {
+    "event": "add_to_cart",
+    "page_location": "https://shop.example.com/products/rudraksha?utm_source=facebook&utm_campaign=c1&fbclid=FB1&gclid=G1",
+    "page_path": "/products/rudraksha",
+    "ecommerce": {
+      "currency": "USD",
+      "value": 98,
+      "items": [
+        {
+          "item_id": "4001",
+          "item_name": "Rudraksha Mala",
+          "item_brand": "Store",
+          "item_category": "Malas",
+          "item_variant": "5 Mukhi",
+          "price": 49,
+          "quantity": 2,
+          "index": 0
+        }
+      ]
+    }
+  },
+  {
+    "event": "purchase",
+    "page_location": "https://shop.example.com/products/rudraksha?utm_source=facebook&utm_campaign=c1&fbclid=FB1&gclid=G1",
+    "page_path": "/products/rudraksha",
+    "ecommerce": {
+      "currency": "USD",
+      "value": 128,
+      "items": [
+        {
+          "item_id": "4001",
+          "item_name": "Rudraksha Mala",
+          "item_brand": "Store",
+          "item_category": "Malas",
+          "item_variant": "5 Mukhi",
+          "price": 49,
+          "quantity": 2,
+          "index": 0
+        },
+        {
+          "item_id": "4002",
+          "item_name": "Shree Yantra",
+          "item_brand": "Store",
+          "item_category": "Yantra",
+          "item_variant": "",
+          "price": 25,
+          "quantity": 1,
+          "index": 1
+        }
+      ],
+      "transaction_id": "777",
+      "tax": 0,
+      "shipping": 10,
+      "coupon": "SAVE5"
+    }
+  }
+]
